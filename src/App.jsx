@@ -11,6 +11,7 @@ import Countdown from './components/Countdown/Countdown';
 import Dua from './components/Dua/Dua';
 import ClosingSection from './components/Footer/ClosingSection';
 import MusicPlayer from './components/MusicPlayer/MusicPlayer';
+import Footer from './components/Footer';
 
 function App() {
   const [invitationOpened, setInvitationOpened] = useState(false);
@@ -69,6 +70,7 @@ function App() {
           <MusicPlayer audioRef={audioRef} />
         </>
       )}
+      <Footer />
     </>
   );
 }

@@ -69,10 +69,16 @@ function OpeningScreen({ onOpenComplete, onStartOpening }) {
     { scope: containerRef },
   );
 
-  const handleOpenInvitation = () => {
+const handleOpenInvitation = () => {
     if (isOpening) return;
 
     setIsOpening(true);
+
+    // Smoothly scroll to the top
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth',
+    });
 
     // Start music directly from the user's click.
     onStartOpening?.();
@@ -137,7 +143,7 @@ function OpeningScreen({ onOpenComplete, onStartOpening }) {
         },
         '-=0.35',
       );
-  };
+};
 
   return (
     <main className="opening-screen" ref={containerRef}>
