@@ -22,7 +22,7 @@ const weddingData = {
 
     guardians: [{
             names: 'Mrs. Mohammed Khasim',
-            designation: 'Vegetable Merchant, Osmaniya Market, Raichur',
+            designation: 'Headmistress, Al-Kareem High School, Raichur',
         },
     ],
 
